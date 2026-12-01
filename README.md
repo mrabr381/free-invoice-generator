@@ -9,10 +9,6 @@
 
 **Live demo:** https://mrabr381.github.io/free-invoice-generator/
 
-![Free Invoice Generator — sample invoice with live totals](assets/screenshot.png)
-
-*The sample invoice: three line items, 20% VAT, £1,020.00 total — rendered live as you type.*
-
 ![Demo — adding a line item updates the invoice and totals live](assets/demo.gif)
 
 ## What it is
